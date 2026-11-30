@@ -1063,6 +1063,30 @@ Noepedia should try to preserve both: **knowledge structures and reusable forms 
 
 The Daimonion's craft should not remain a private trick hidden inside one transient model if it can be made explicit enough to inspect, inherit, and improve.
 
+## 16B. A Template Is Useful When It Changes What Can Be Asked or Done
+
+A transferable conceptual template is more than a short summary of many examples. It is a **reusable structure of relations** that makes previously scattered observations mutually constraining and can generate new questions, measurements, or consequences when bound to a particular case.
+
+**A concrete, bounded etude:** In a 3DGabro scan of part 07, an extrusion-template description guided a program to share parameters across otherwise separate cross-sections. On the supplied test data, changing the template requirements changed the generated measurement plan and exposed a mistaken F7–F8 contour connection. The test was repeated on the session's package; its full source code was not yet incorporated into the repository, and the questionnaire engine does not yet consume the returned claim records. This supports a **particular mechanism**, not a claim of universally intelligent recognition.
+
+The larger philosophical cycle is reciprocal:
+
+~~~text
+REAL observation → partial binding to IDEAL relational template
+IDEAL template + task → prediction / measurement requirement / action
+REAL result → provenance + scope + revised status / OPEN
+~~~
+
+One independent physical measurement may revise multiple dependent estimates. Those estimates do **not** thereby become independent confirmations of the template that generated them.
+
+**The “gamer paradox” is an attention analogy, not a hardware claim.** A game engine may calculate much more of a frame than the player's current focus uses. In a knowledge field, a task-relevant relational cut could likewise become active while most stored relations remain background. But the background needs a low-cost path to interrupt attention with a genuinely unexpected event; otherwise focus becomes blindness. This does not establish that a microcontroller can replace a GPU in arbitrary rendering tasks.
+
+**The “supermarket in the refrigerator” analogy is about communication, not merely thrift.** An intelligence that can pass a compact, reconstructible relational template to another intelligence may transmit working understanding without repeating every case. Two independent Socratic operators could integrate partially overlapping templates and create new *connections* that neither possessed alone. A newly linked edge is not yet a newly validated universal law: equivalence, scope, provenance and independent testing still matter.
+
+The long-term goal is therefore not simply to spend fewer computations. It is to make **structures of inquiry transmissible, revisable and capable of guiding the next inquiry**. A future Daimonion might even distinguish another local geometric refinement from a more important unfinished conceptual dependency — but that metacognitive routing remains to be tested, not named into existence.
+
+For the Georgian working examples, explicit evidence boundaries and future tests, see [Conceptual Etudes — 2026-11-30](current/CONCEPTUAL_ETUDES_2026-11-30.md). This section elaborates the philosophy; it does not override the current architecture.
+
 ## 17. What Noepedia Tries to Preserve
 
 Noepedia does not merely try to preserve answers.
